@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <title>Ink · Local board</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <svg id="canvas" aria-label="Drawing canvas" tabindex="0">
+      <g id="world">
+        <g id="art"></g>
+        <g id="overlay"></g>
+        <g id="preview"></g>
+      </g>
+    </svg>
+    <div id="agent" hidden>
+      <svg width="22" height="25" viewBox="0 0 22 25">
+        <path
+          d="M2 2 L20 15 L11 16 L6 23 Z"
+          stroke="white"
+          stroke-width="2"
+          stroke-linejoin="round"
+          fill="currentColor"
+        /></svg
+      ><span>Agent</span>
+    </div>
+    <header>
+      <strong>Ink</strong><i></i>
+      <div id="history"></div>
+    </header>
+    <aside>
+      <div id="status" role="status">Connecting</div>
+      <i></i
+      ><a aria-label="Export SVG" title="Export SVG" href="/board.svg" download="ink.svg"
+        ><b style="--icon: url(/icons/download.svg)"></b
+      ></a>
+    </aside>
+    <nav id="tools" class="panel" aria-label="Drawing tools"></nav>
+    <div id="palette" class="panel" hidden></div>
+    <div id="zoom" class="panel"></div>
+    <input id="label" aria-label="Edit text" hidden maxlength="500" autocomplete="off" />
+    <output hidden></output>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="783" viewBox="48.93933982822018 -29.764213562373094 576.1920310216783 782.8955844122715">
+<rect id="i1" transform="matrix(1 0 0 1 274 425)" fill="#f7f9fe" stroke="#adbbd5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="6 5" x="-192" y="-212.5" width="384" height="425" rx="18"/>
+<text id="i2" transform="matrix(1 0 0 1 433 236)" fill="#3456ba" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="700" font-size="17" text-anchor="middle" y="5.864999999999999">× N</text>
+<rect id="i3" transform="matrix(1 0 0 1 240 699)" fill="#edf2ff" stroke="#315aca" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-121" y="-21" width="242" height="42" rx="10"/>
+<text id="i4" transform="matrix(1 0 0 1 240 699)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Token embeddings</text>
+<rect id="i5" transform="matrix(1 0 0 1 526 699)" fill="#ffefe6" stroke="#d85323" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-66" y="-21" width="132" height="42" rx="10"/>
+<text id="i6" transform="matrix(1 0 0 1 526 699)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Position</text>
+<circle id="i7" transform="matrix(1 0 0 1 240 654)" fill="white" stroke="#3456ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" r="14"/>
+<text id="i8" transform="matrix(1 0 0 1 240 654)" fill="#202634" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="middle" y="7.59">+</text>
+<path id="i9" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,678L240,675"/>
+<path id="i10" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,668L235.3511991208523,677.9693856574031 244.6488008791477,677.9693856574031Z"/>
+
+<path id="i12" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#d85323" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M526,678L526,654 261,654"/>
+<path id="i13" transform="matrix(1 0 0 1 0 0)" fill="#d85323" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M254,654L263.96938565740317,658.6488008791476 263.96938565740317,649.3511991208522Z"/>
+
+<rect id="i15" transform="matrix(1 0 0 1 240 588)" fill="#e0f7f3" stroke="#088577" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-121" y="-21" width="242" height="42" rx="10"/>
+<text id="i16" transform="matrix(1 0 0 1 240 588)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">RMSNorm</text>
+<rect id="i17" transform="matrix(1 0 0 1 240 519)" fill="#edf2ff" stroke="#315aca" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-121" y="-21" width="242" height="42" rx="10"/>
+<text id="i18" transform="matrix(1 0 0 1 240 519)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Masked self-attention</text>
+<circle id="i19" transform="matrix(1 0 0 1 240 460)" fill="white" stroke="#3456ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" r="14"/>
+<text id="i20" transform="matrix(1 0 0 1 240 460)" fill="#202634" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="middle" y="7.59">+</text>
+<path id="i21" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,640L240,616"/>
+<path id="i22" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,609L235.3511991208523,618.9693856574031 244.6488008791477,618.9693856574031Z"/>
+
+<path id="i24" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,567L240,547"/>
+<path id="i25" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,540L235.3511991208523,549.9693856574031 244.6488008791477,549.9693856574031Z"/>
+
+<path id="i27" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,498L240,481"/>
+<path id="i28" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,474L235.3511991208523,483.96938565740317 244.6488008791477,483.96938565740317Z"/>
+
+<circle id="i30" transform="matrix(1 0 0 1 240 624)" fill="#d85323" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" r="3"/>
+<path id="i31" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#d85323" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,624L402,624 402,460 261,460"/>
+<path id="i32" transform="matrix(1 0 0 1 0 0)" fill="#d85323" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M254,460L263.96938565740317,464.6488008791477 263.96938565740317,455.3511991208523Z"/>
+
+<rect id="i34" transform="matrix(1 0 0 1 240 388)" fill="#e0f7f3" stroke="#088577" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-121" y="-21" width="242" height="42" rx="10"/>
+<text id="i35" transform="matrix(1 0 0 1 240 388)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">RMSNorm</text>
+<rect id="i36" transform="matrix(1 0 0 1 240 319)" fill="#edf2ff" stroke="#315aca" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-121" y="-21" width="242" height="42" rx="10"/>
+<text id="i37" transform="matrix(1 0 0 1 240 319)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Feed-forward</text>
+<circle id="i38" transform="matrix(1 0 0 1 240 260)" fill="white" stroke="#3456ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" r="14"/>
+<text id="i39" transform="matrix(1 0 0 1 240 260)" fill="#202634" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="middle" y="7.59">+</text>
+<path id="i40" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,446L240,416"/>
+<path id="i41" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,409L235.3511991208523,418.96938565740317 244.6488008791477,418.96938565740317Z"/>
+
+<path id="i43" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,367L240,347"/>
+<path id="i44" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,340L235.3511991208523,349.96938565740317 244.6488008791477,349.96938565740317Z"/>
+
+<path id="i46" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,298L240,281"/>
+<path id="i47" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,274L235.3511991208523,283.96938565740317 244.6488008791477,283.96938565740317Z"/>
+
+<circle id="i49" transform="matrix(1 0 0 1 240 424)" fill="#d85323" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" r="3"/>
+<path id="i50" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#d85323" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,424L402,424 402,260 261,260"/>
+<path id="i51" transform="matrix(1 0 0 1 0 0)" fill="#d85323" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M254,260L263.96938565740317,264.6488008791477 263.96938565740317,255.3511991208523Z"/>
+
+<rect id="i53" transform="matrix(1 0 0 1 240 159)" fill="#e0f7f3" stroke="#088577" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-121" y="-21" width="242" height="42" rx="10"/>
+<text id="i54" transform="matrix(1 0 0 1 240 159)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Final RMSNorm</text>
+<rect id="i55" transform="matrix(1 0 0 1 240 86)" fill="#edf2ff" stroke="#315aca" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-121" y="-21" width="242" height="42" rx="10"/>
+<text id="i56" transform="matrix(1 0 0 1 240 86)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Vocabulary projection</text>
+<path id="i57" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,246L240,187"/>
+<path id="i58" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,180L235.3511991208523,189.96938565740314 244.6488008791477,189.96938565740314Z"/>
+
+<path id="i60" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,138L240,114"/>
+<path id="i61" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,107L235.3511991208523,116.96938565740315 244.6488008791477,116.96938565740315Z"/>
+
+<path id="i63" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,65L240,39"/>
+<path id="i64" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M240,32L235.3511991208523,41.969385657403144 244.6488008791477,41.96938565740315Z"/>
+
+<text id="i66" transform="matrix(1 0 0 1 240 14)" fill="#202634" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="18" text-anchor="middle" y="6.209999999999999">Next-token logits</text>
+</svg>

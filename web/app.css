@@ -1,0 +1,269 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font:
+    14px -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: #22252d;
+  --blue: #365bf4;
+  --line: #e5e6eb;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  user-select: none;
+}
+#canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  outline: none;
+}
+#art > * {
+  pointer-events: visiblePainted;
+  cursor: move;
+}
+#art [fill='none']:is(circle, ellipse, rect) {
+  pointer-events: all;
+}
+#canvas[data-tool]:not([data-tool='select']) #art > * {
+  pointer-events: none;
+}
+#canvas[data-tool='eraser'] #art > * {
+  pointer-events: visiblePainted;
+  cursor: crosshair;
+}
+#canvas[data-tool='hand'] {
+  cursor: grab;
+}
+#overlay,
+#preview,
+#agent {
+  pointer-events: none;
+}
+header,
+aside,
+nav,
+#palette,
+#zoom,
+#history {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+header,
+aside,
+.panel,
+output,
+#label,
+#agent {
+  position: fixed;
+}
+header,
+aside {
+  background: #fffffff2;
+  top: 19px;
+  border-radius: 12px;
+  padding: 3px;
+}
+header {
+  left: 24px;
+}
+strong {
+  font:
+    bold italic 31px Georgia,
+    serif;
+  letter-spacing: -2px;
+  padding: 0 6px 3px 0;
+}
+aside {
+  right: 22px;
+}
+i {
+  display: block;
+  height: 20px;
+  width: 1px;
+  margin: 0 7px;
+  background: var(--line);
+}
+button,
+a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+}
+button:hover,
+a:hover {
+  background: #f2f3f6;
+}
+button:disabled {
+  opacity: 0.32;
+  cursor: default;
+  background: transparent;
+}
+button[aria-pressed='true'] {
+  background: var(--blue);
+  color: white;
+}
+b {
+  display: block;
+  width: 19px;
+  height: 19px;
+  background: currentColor;
+  mask: var(--icon) center/contain no-repeat;
+}
+#status {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #565e6c;
+  padding: 0 5px;
+}
+#status:before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #27af78;
+}
+#status.busy:before {
+  background: var(--blue);
+}
+#status.off:before {
+  background: #e7543d;
+}
+.panel {
+  background: white;
+  border-radius: 15px;
+  padding: 6px;
+  box-shadow:
+    0 3px 14px #1723480c,
+    0 1px 3px #1723480a;
+  border: 1px solid var(--line);
+}
+#tools,
+#palette,
+output {
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 26px;
+}
+#tools button {
+  width: 39px;
+  height: 39px;
+}
+#tools b {
+  width: 20px;
+  height: 20px;
+}
+#palette {
+  bottom: 90px;
+}
+#palette span,
+#color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+#zoom {
+  left: 24px;
+  bottom: 30px;
+  border-radius: 12px;
+  padding: 4px;
+  gap: 0;
+}
+#zoom b {
+  width: 16px;
+  height: 16px;
+}
+#zoom button {
+  height: 32px;
+  width: 32px;
+}
+#zoom #percent {
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  font-weight: 500;
+  width: 52px;
+}
+#agent {
+  color: var(--blue);
+  transition: transform 0.28s ease;
+  top: 0;
+  left: 0;
+  filter: drop-shadow(0 2px 3px #25357522);
+}
+#agent span {
+  display: block;
+  background: currentColor;
+  margin: -7px 0 0 15px;
+  color: white;
+  background: var(--blue);
+  border-radius: 4px 9px 9px 9px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 550;
+}
+#label {
+  transform: translate(-50%, -50%);
+  font: 18px Arial;
+  text-align: center;
+  outline: 2px solid var(--blue);
+  border: none;
+  padding: 3px;
+}
+output {
+  bottom: 100px;
+  background: #202535;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  max-width: 80vw;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 900px) {
+  #zoom {
+    bottom: 94px;
+    left: 12px;
+  }
+  #tools {
+    bottom: 15px;
+    gap: 0;
+  }
+  #tools button {
+    width: min(9vw, 39px);
+  }
+  #tools i {
+    margin: 0 3px;
+  }
+  #palette {
+    bottom: 148px;
+  }
+  header {
+    left: 10px;
+  }
+  aside {
+    right: 10px;
+  }
+  header,
+  aside {
+    top: 10px;
+  }
+}

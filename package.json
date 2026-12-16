@@ -1,0 +1,31 @@
+{
+  "name": "ink-board",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "ink": "node src/cli.js",
+    "test": "node --test test/*.test.js",
+    "examples": "node examples/render.js",
+    "compare": "node test/compare.js",
+    "mcp": "node src/mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@napi-rs/canvas": "^1.2.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "lucide-static": "^1.93.0",
+    "quickjs-emscripten": "^0.32.0",
+    "svg-path-bbox": "^2.1.0",
+    "svgpath": "^2.7.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "js-tiktoken": "^1.0.21",
+    "paper": "^0.17.0",
+    "prettier": "^3.10.3"
+  }
+}

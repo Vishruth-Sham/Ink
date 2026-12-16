@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="893" height="428" viewBox="-20.131370849898474 -39.131370849898474 893.2627416997968 428.26274169979695">
+<rect id="i1" transform="matrix(1 0 0 1 85 160)" fill="#edf2ff" stroke="#315aca" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-72" y="-26" width="144" height="52" rx="10"/>
+<text id="i2" transform="matrix(1 0 0 1 85 160)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Web client</text>
+<rect id="i3" transform="matrix(1 0 0 1 302 160)" fill="#edf2ff" stroke="#315aca" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-80" y="-26" width="160" height="52" rx="10"/>
+<text id="i4" transform="matrix(1 0 0 1 302 160)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">API gateway</text>
+<rect id="i5" transform="matrix(1 0 0 1 532 160)" fill="#fff0e1" stroke="#ea7325" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-77" y="-26" width="154" height="52" rx="10"/>
+<text id="i6" transform="matrix(1 0 0 1 532 160)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Job queue</text>
+<rect id="i7" transform="matrix(1 0 0 1 758 160)" fill="#edf2ff" stroke="#315aca" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-72" y="-26" width="144" height="52" rx="10"/>
+<text id="i8" transform="matrix(1 0 0 1 758 160)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Workers</text>
+<rect id="i9" transform="matrix(1 0 0 1 390 330)" fill="#e2f7ee" stroke="#16826c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-83" y="-26" width="166" height="52" rx="10"/>
+<text id="i10" transform="matrix(1 0 0 1 390 330)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">PostgreSQL</text>
+<rect id="i11" transform="matrix(1 0 0 1 302 20)" fill="#e2f7ee" stroke="#16826c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-72" y="-26" width="144" height="52" rx="10"/>
+<text id="i12" transform="matrix(1 0 0 1 302 20)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Cache</text>
+<rect id="i13" transform="matrix(1 0 0 1 758 330)" fill="#e2f7ee" stroke="#16826c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" x="-82" y="-26" width="164" height="52" rx="10"/>
+<text id="i14" transform="matrix(1 0 0 1 758 330)" fill="#192a50" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle" y="5.52">Object storage</text>
+<path id="i15" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M157,160L215,160"/>
+<path id="i16" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M222,160L212.03061434259686,155.3511991208523 212.03061434259686,164.6488008791477Z"/>
+
+<text id="i18" transform="matrix(1 0 0 1 190 142)" fill="#465877" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="14" text-anchor="middle" y="4.83">HTTPS</text>
+<path id="i19" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M382,160L448,160"/>
+<path id="i20" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M455,160L445.03061434259683,155.3511991208523 445.03061434259683,164.6488008791477Z"/>
+
+<text id="i22" transform="matrix(1 0 0 1 419 142)" fill="#465877" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="14" text-anchor="middle" y="4.83">publish</text>
+<path id="i23" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M609,160L679,160"/>
+<path id="i24" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M686,160L676.0306143425969,155.3511991208523 676.0306143425969,164.6488008791477Z"/>
+
+<text id="i26" transform="matrix(1 0 0 1 647 142)" fill="#465877" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="14" text-anchor="middle" y="4.83">pull</text>
+<path id="i27" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M302,134L302,53"/>
+<path id="i28" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M302,46L297.3511991208523,55.969385657403144 306.6488008791477,55.96938565740315Z"/>
+
+<text id="i30" transform="matrix(1 0 0 1 335 93)" fill="#465877" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="14" text-anchor="middle" y="4.83">read</text>
+<path id="i31" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M302,186L302,249 390,249 390,297"/>
+<path id="i32" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M390,304L394.6488008791477,294.03061434259683 385.3511991208523,294.03061434259683Z"/>
+
+<text id="i34" transform="matrix(1 0 0 1 346 232)" fill="#465877" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="14" text-anchor="middle" y="4.83">write job</text>
+<path id="i35" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M758,186L758,297"/>
+<path id="i36" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M758,304L762.6488008791476,294.03061434259683 753.3511991208524,294.03061434259683Z"/>
+
+<text id="i38" transform="matrix(1 0 0 1 789 246)" fill="#465877" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="14" text-anchor="middle" y="4.83">save</text>
+<path id="i39" transform="matrix(1 0 0 1 0 0)" fill="none" stroke="#435676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M722,186L722,228 640,228 640,330 480,330"/>
+<path id="i40" transform="matrix(1 0 0 1 0 0)" fill="#435676" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M473,330L482.96938565740317,334.6488008791477 482.96938565740317,325.3511991208523Z"/>
+
+<text id="i42" transform="matrix(1 0 0 1 555 310)" fill="#465877" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" font-family="Arial, sans-serif" font-weight="400" font-size="14" text-anchor="middle" y="4.83">update status</text>
+</svg>
