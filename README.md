@@ -54,3 +54,7 @@ Each example is a drawing program. Run `npm run examples` to regenerate the [SVG
 `npm test` exercises the scene, isolation, persistence, editing, CLI and observations. `npm run compare` measures radial drawing source tokens and warm Ink execution and PNG rendering. No API keys, hosted services or model calls are needed.
 
 This is a local experiment. Use trusted local accounts and keep the HTTP server on loopback. The full history includes drawing program source. Avoid putting secrets in programs.
+
+## License
+
+[MIT](LICENSE)
