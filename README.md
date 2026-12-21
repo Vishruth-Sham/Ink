@@ -58,3 +58,7 @@ This is a local experiment. Use trusted local accounts and keep the HTTP server 
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Built by [Vishruth Shambhat](https://vshamb.dev). More about this one [on my site](https://vshamb.dev/projects/ink).
